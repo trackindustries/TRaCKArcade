@@ -45,13 +45,9 @@ Every game has a **HOW TO PLAY** option on its setup screen with a QR code that 
 
 <p align="center">
 <img src="Media/Screenshots/Games-menu.png" alt="TRaCK Arcade: two player consoles connected to the Brain" width="240">
-<img src="Media/Screenshots/system-hero.jpeg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
-<img src="Media/Screenshots/system-hero.jpeg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
-  
-  <img src=“Media/Screenshots/how_to_play.png” alt=“How to Play” width=“240”>
-  <img src="Media/Screenshots/Games-menu.png” alt="Games menu on the console screen" width="240">
-  <img src=”Media/Screenshots/how_to_play.png” alt="How To Play" width="240">
-  <img src=”Media/Screenshots/Reaction_Race.png” alt="Reaction Race Tile Bash" width="240">
+<img src="Media/Screenshots/how_to_play.png" alt="How TO Play" width="240">
+<img src="Media/Screenshots/Reaction_Race.png." alt="ReactionRace" width="240">
+
 </p>
 
 ---
