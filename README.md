@@ -92,8 +92,8 @@ Everything needed to build a system is in this repo.
 | Build Manual | [docs/TRaCK-Arcade-Build-Manual.html](docs/TRaCK-Arcade-Build-Manual.html) |
 
 <p align="center">
-  <img src="Media/Screenshots/IMG_8489.jpeg" alt="Marvin Says" width="480">
-  <img src="Media/Screenshots/IMG_0893.jpeg" alt="Brain face plate with link ports" width="480">
+  <img src="Media/Screenshots/IMG_8489.jpeg" alt="Marvin Says" width="420">
+  <img src="Media/Screenshots/IMG_0893.jpeg" alt="Brain face plate with link ports" width="420">
 </p>
 
 ### Main parts
