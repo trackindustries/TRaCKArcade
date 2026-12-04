@@ -45,7 +45,7 @@ Every game has a **HOW TO PLAY** option on its setup screen with a QR code that 
 
 <p align="center">
   <img src="Media/Screenshots/Games-menu.png" alt="Games menu on the console screen" width="240">
-  <img src=”Media/Screenshots/how_to_play.png" alt="Ocean Battle on the grid" width="240">
+  <img src=”Media/Screenshots/how_to_play.png" alt="How To Play" width="240">
   <img src=”Media/Screenshots/Reaction_Race.png" alt="Reaction Race Tile Bash" width="240">
 </p>
 
