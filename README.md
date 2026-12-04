@@ -17,7 +17,7 @@ Firmware for Ocean Battle Game
 
 ## What is TRaCK Arcade?
 
-TRaCK Arcade started life as **Ocean Battle**, a one-of-a-kind electronic Battleship game built as a gift. It grew into a platform: two identical **Player Consoles** plug into a central **Brain** that runs every game, keeps score and referees play.
+TRaCK Arcade started life as **Ocean Battle**, a one-of-a-kind electronic Battleship(R) style game built as a gift. It grew into a platform: two identical **Player Consoles** plug into a central **Brain** that runs every game, keeps score and referees play.
 
 Each console has:
 
