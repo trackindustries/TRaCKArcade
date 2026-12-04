@@ -10,7 +10,7 @@ Firmware for Ocean Battle Game
 </p>
 
 <p align="center">
-  <img src="media/screenshots/system-hero.jpg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
+  <img src="Media/Screenshots/system-hero.jpeg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
 </p>
 
 ---
