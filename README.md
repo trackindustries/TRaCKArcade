@@ -80,7 +80,7 @@ The Brain and both consoles must run the same firmware version or games won't st
 
 ## Build your own
 
-Everything needed to build a system is in this repo.
+Everything needed to build a system will be in this repo soon.
 
 | What | Where |
 |---|---|
