@@ -44,6 +44,7 @@ The **Brain** holds all the game logic, decides every outcome, plays the sound, 
 Every game has a **HOW TO PLAY** option on its setup screen with a QR code that opens its manual.
 
 <p align="center">
+  <img src=“Media/Screenshots/how_to_play.png” alt=“How to Play” width=“240”>
   <img src="Media/Screenshots/Games-menu.png” alt="Games menu on the console screen" width="240">
   <img src=”Media/Screenshots/how_to_play.png” alt="How To Play" width="240">
   <img src=”Media/Screenshots/Reaction_Race.png” alt="Reaction Race Tile Bash" width="240">
