@@ -17,15 +17,17 @@ Firmware for Ocean Battle Game
 
 ## What is TRaCK Arcade?
 
-TRaCK Arcade started life as **Ocean Battle**, a one-of-a-kind electronic Battleship(R) style game built as a gift. It grew into a platform: two identical **Player Consoles** plug into a central **Brain** that runs every game, keeps score and referees play.
+**TRaCK Arcade** started life as **Ocean Battle**, a one-of-a-kind electronic Battleship(R) style game I built as a gift for some dear friends of ours. It grew into a platform of games instead of just one. It’s two identical **Player Consoles** plug into a central **Brain** that runs every game, keeps score and referees play.
 
 Each console has:
 
-- a **12×12 grid of light-up buttons** (NeoTrellis) you tap to play
+- a **12×12 grid of light-up buttons** (6 NeoTrellis connected in 3x3 grid) you tap to play
 - a **3.5" colour screen** (portrait) for menus, scores and clocks
 - a **rotary dial** for choosing options and confirming moves
 
-The **Brain** holds all the game logic, decides every outcome, plays the sound, and pushes firmware updates to both consoles. New games arrive over the air, so a system in another state gets new games without anyone opening a case.
+That BTW is how this ALL started; I had a 4x4 Adafruit NeoTrellis and thought “what can I do with this?”. Ocean Battle was born.
+
+The **Brain** holds all the game logic, decides every outcome, plays the sound, and pushes firmware updates to both consoles. New games arrive via over the air (OTA) updates. Did this because the friends I built this for live in a different state. I wanted them to be able to get updates because I know me, and I know I’m going to keep developing on it as new ideas/games come in to mind.
 
 <p align="center">
   <img src="Media/Screenshots/system-hero.jpeg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
@@ -36,13 +38,13 @@ The **Brain** holds all the game logic, decides every outcome, plays the sound, 
 
 | Game | Players | What it is |
 |---|---|---|
-| **Ocean Battle** | 2 | Hide your fleet, hunt theirs. Board sizes, salvo mode and practice mode. |
+| **Ocean Battle** | 1-2 | 6x6, 8x8, 10x10 or 12x12 grid size with increasing number of ships to keep same ratio as originally 10x10 grade. Hide your fleet, hunt theirs. Board sizes, salvo mode and practice mode. This is the only game I spent time programming a ‘computer’ player so you could play 1 player. |
 | **Connect X** | 2 | Drop chips to connect a line. Choose columns, rows and how many in a row. **Zero G** mode lets chips float where you tap. |
 | **Reversi** | 2 | Flip your opponent's discs. 8×8, 10×10 or 12×12, hints, auto pass, **Anti** (fewest discs wins) and chess-clock timing. |
 | **Pixel Sketch** | 2 | One player draws a secret word on the grid while the other guesses against a 60-second clock. Built-in word lists plus your own. |
-| **Reaction Race** | 1–2 | Four reflex modes: Classic, Rule Rush, Tile Bash and Mind Trick. |
-| **Marvin Says** | 1–2 | Watch the colour sequence, tap it back. Solo, Race and Build modes. |
-| **Checkers** | 2 | *Coming in v7.0.* 8×8 to 12×12, forced jumps, flying kings, timed play. |
+| **Reaction Race** | 1–2 | Four reflex modes: Classic, Rule Rush, Tile Bash and Mind Trick. 1 player plays agains themself not the computer so no extra work here. |
+| **Marvin Says** | 1–2 | Watch the colour sequence, tap it back. Solo, Race and Build modes. 1 player plays agains themself not the computer so no extra work here.  |
+| **Checkers** | 2 | *New in v7.0.* 8×8 to 12×12 grid size, options to force jumps, flying kings, timed play. |
 
 Every game has a **HOW TO PLAY** option on its setup screen with a QR code that opens its manual.
 
@@ -66,6 +68,7 @@ Every game has a **HOW TO PLAY** option on its setup screen with a QR code that 
 | Pixel Sketch | [track.industries/pixelsketch](https://track.industries/pixelsketch) |
 | Reaction Race | [track.industries/reactionrace](https://track.industries/reactionrace) |
 | Marvin Says | [track.industries/marvinsays](https://track.industries/marvinsays) |
+| Checkers | [track.industries/checkers](https://track.industries/checkers) |
 
 ---
 
@@ -138,6 +141,7 @@ Firmware is written in Arduino C++ for the ESP32-S3.
 
 | Version | Highlights |
 |---|---|
+| v7.0 | Checkers|
 | v6.0 | Marvin Says; two-page Games menu |
 | v5.0 | Reaction Race; HOW TO PLAY on every game |
 | v4.01 | Smooth fonts across every screen |
