@@ -133,7 +133,7 @@ Firmware is written in Arduino C++ for the ESP32-S3.
 - **Consoles need TFT_eSPI set up**: `User_Setup_Select.h` loads `User_Setups/Setup202_OceanBattle.h`, and that file must contain `#define SMOOTH_FONT`.
 - **`protocol.h` must be identical** in both sketch folders.
 - **Versions:** `FW_VERSION` is major×100 + minor (v6.0 = `600`). A new game bumps the major number; everything else bumps the minor.
-- **Release binaries:** export the compiled binary and rename it to `brain.bin` / `console.bin` before adding it to `firmware/`.
+- **Release binaries:** updated files located in the release notes artifacts section. Current release files in **Latest** release.
 
 ---
 
