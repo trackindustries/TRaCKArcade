@@ -27,6 +27,9 @@ Each console has:
 
 The **Brain** holds all the game logic, decides every outcome, plays the sound, and pushes firmware updates to both consoles. New games arrive over the air, so a system in another state gets new games without anyone opening a case.
 
+<p align="center">
+  <img src="Media/Screenshots/system-hero.jpeg" alt="TRaCK Arcade: two player consoles connected to the Brain" width="800">
+</p>
 ---
 
 ## Games
