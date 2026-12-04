@@ -1,7 +1,7 @@
 # TRaCK Arcade
 Firmware for Ocean Battle Game
 <p align="center">
-  <img src="media/track-arcade-logo.png" alt="TRaCK Arcade" width="520">
+  <img src="media/track_arcade_logo.png" alt="TRaCK Arcade" width="520">
 </p>
 
 <p align="center">
