@@ -93,7 +93,7 @@ Everything needed to build a system is in this repo.
 
 <p align="center">
   <img src="Media/Screenshots/IMG_8489.jpeg" alt="Marvin Says" width="480">
-  <img src="media/screenshots/brain-faceplate.jpg" alt="Brain face plate with link ports" width="380">
+  <img src="Media/Screenshots/IMG_0893.jpeg" alt="Brain face plate with link ports" width="480">
 </p>
 
 ### Main parts
