@@ -44,7 +44,7 @@ The **Brain** holds all the game logic, decides every outcome, plays the sound, 
 Every game has a **HOW TO PLAY** option on its setup screen with a QR code that opens its manual.
 
 <p align="center">
-<img src="Media/Screenshots/Games-menu.png" alt="TRaCK Arcade: two player consoles connected to the Brain" width="240">
+<img src="Media/Screenshots/Games-menu.png" alt="Game Menu" width="240">
 <img src="Media/Screenshots/how_to_play.png" alt="How TO Play" width="240">
 <img src="Media/Screenshots/Reaction_Race.png." alt="ReactionRace" width="240">
 
